@@ -1,2 +1,2 @@
 
-![image alt](https://github.com/S4WN00BZ/S4WN00BZ/blob/e9c6f7ec9580c553ec970e5e1702c26c362752a0/wpnz2.png)
+![image alt](https://github.com/S4WN00BZ/S4WN00BZ/blob/271a0b9b49d8e6e6eb4acaabdd1b2c3666c06dfa/Untitled63_20261207004020.png)
